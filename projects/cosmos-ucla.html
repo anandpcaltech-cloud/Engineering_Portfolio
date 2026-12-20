@@ -60,7 +60,7 @@
 <div class="video-wrap"><a class="video" href="https://www.youtube.com/watch?v=gZasap9v9yA" data-yt="gZasap9v9yA" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span class="video-label">Play video: PID biwheeled robot (YouTube)</span></a></div>
 <div class="prose">
 <!-- EDIT: PID Biwheeled Robot text -->
-<p>For our final project in the mechatronics section of the program, we created a two-wheeled robot that balanced using a PID code. We also tuned the PID systems over a period of two weeks to make the robot stand upright. The ultimate goal was for it to go through a path with many obstructions in an orderly fashion and as fast as possible. We implemented a simple algorithm where the robot would turn to its right every time until a pathway was unblocked, excluding the path it came from. This worked well. We also had to slow the robot down significantly to complete the path, otherwise it was unable to stop in time and would hit the obstacles. To the right is a video of our robot going through the path.</p>
+<p>For our final project in the mechatronics section of the program, we built a two-wheeled robot that balanced using PID control. We tuned the PID system over two weeks until the robot stood upright. The goal was for it to run a path with many obstructions in an orderly way and as fast as possible. We used a simple algorithm: the robot turns right each time until a pathway is unblocked, excluding the path it came from. This worked well. We also had to slow the robot down significantly, because at higher speed it could not stop in time and hit the obstacles. The video shows our robot running the path.</p>
 <!-- END EDIT -->
 </div>
 </div>
@@ -71,7 +71,7 @@
 <div class="sub-head"><h3>Characterising a Rocket Motor</h3><dl class="specs small"><div><dt>Motor</dt><dd>C6-5</dd></div><div><dt>Aluminum bar</dt><dd>12 in</dd></div></dl></div>
 <div class="prose">
 <!-- EDIT: Characterising a Rocket Motor text -->
-<p>Before building the rocket, we conducted an experiment to figure out how well the rocket motor stuck to the specification. We also wanted to figure out how the burn of a motor was. We used a 12 in long aluminum bar with a bending sensor at the end to calculate the deflection, and from the deflection, the force applied at the end. This would be the force of the motor. The blue in the graph to the right indicates the noisy data, while the red is a moving average of the force. Overall, the motor seemed to match the data specs pretty well, allowing us to use the default configuration in OpenRocket for a C6-5 rocket motor.</p>
+<p>Before building the rocket, we ran an experiment to check how closely the motor matched its specification and to see how it burned. We used a 12 in aluminum bar with a bending sensor at the end to measure deflection, and calculated the force at the end of the bar, which is the motor's force, from that deflection. In the graph, blue is the noisy data and red is a moving average of the force. The motor matched its data specs well, so we used the default OpenRocket configuration for a C6-5 motor.</p>
 <!-- END EDIT -->
 </div>
 <figure class="slot" data-slot="cosmos/motor-thrust-graph" data-section="motor" style="--ar:4/3"><a class="frame" href="../images/cosmos/motor-thrust-graph.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/cosmos/motor-thrust-graph.jpg" alt="Experimental force against time for a C6-5 motor" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
@@ -83,7 +83,7 @@
 <div class="split">
 <div class="prose">
 <!-- EDIT: Carbon Fiber Rocket Body text -->
-<p>We made our rocket body after designing the entire rocket in OpenRocket. The body was made of 2 layers of Carbon Fiber wrapped around a mandrel of 1.25". This was then cured overnight in an autoclave before being extracted. To remove the body from the mandrel was difficult, so we placed the body-mandrel combination in a freezer to cool down the aluminum, thus shrinking it more than the carbon fiber, allowing an easier removal. We also drilled two holes and added mounting pins to line the rocket on the launch stand.</p>
+<p>We designed the entire rocket in OpenRocket, then made the body from two layers of carbon fiber wrapped around a 1.25 in mandrel and cured overnight in an autoclave. Removing the body from the mandrel was difficult. We put the body and mandrel in a freezer so the aluminum would shrink more than the carbon fiber, which made removal easier. We also drilled two holes and added mounting pins to line the rocket up on the launch stand.</p>
 <!-- END EDIT -->
 </div>
 <div class="media">
@@ -96,7 +96,7 @@
 <div class="split">
 <div class="prose">
 <!-- EDIT: Rocket Fins text -->
-<p>We initially planned to waterjet our fins out of plywood, but the machine was having difficulties at the time we needed the fins. Therefore, we laser-cut them and epoxied them onto the body instead.</p>
+<p>We planned to waterjet the fins out of plywood, but the machine was having difficulties when we needed them. We laser-cut the fins instead and epoxied them onto the body.</p>
 <!-- END EDIT -->
 </div>
 <div class="media">
@@ -109,7 +109,7 @@
 <div class="split">
 <div class="prose">
 <!-- EDIT: Motor Retaining Bulkhead text -->
-<p>We epoxied the two bulkheads into the body. The inner one has a small hole to let the ejection charge fire in the opposite direction, and we used tape to shrink the size, making the motor a tighter fit. We also included a metal retaining pin to ensure the motor does not eject itself when the parachute ejection charge is fired.</p>
+<p>We epoxied two bulkheads into the body. The inner one has a small hole so the ejection charge fires in the opposite direction, and we used tape to reduce the opening, which made the motor a tighter fit. We also added a metal retaining pin so the motor does not eject when the parachute ejection charge fires.</p>
 <!-- END EDIT -->
 </div>
 <div class="media">
@@ -121,7 +121,7 @@
 <div class="sub-head"><h3>Wind Tunnel Testing</h3></div>
 <div class="prose">
 <!-- EDIT: Wind Tunnel Testing text -->
-<p>One of the requirements to launch was a stable rocket. This means that the center of gravity should be ahead of the center of pressure on this rocket. We tested this by creating a locking point at the center of gravity. The video of this can be found below. Since the rocket reverted to its original orientation, it was stable and cleared for launch.</p>
+<p>A stable rocket was a requirement to launch, which means the center of gravity must be ahead of the center of pressure. We tested this by creating a locking point at the center of gravity. The video below shows the test. The rocket returned to its original orientation, so it was stable and cleared for launch.</p>
 <!-- END EDIT -->
 </div>
 <div class="video-wrap"><a class="video" href="https://www.youtube.com/watch?v=NpcKC4zXa60" data-yt="NpcKC4zXa60" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span class="video-label">Play video: Center of gravity test (YouTube)</span></a></div>
@@ -132,7 +132,7 @@
 <div class="split">
 <div class="prose">
 <!-- EDIT: Finished rocket text -->
-<p>Our finished rocket rests upon a stand we created for it. The stand was made of plywood that was cut on the water jet. Our first paint job was uneven, resulting in bubbles on the surface, increasing drag. We wiped it down and repainted the surface to improve the finish.</p>
+<p>The finished rocket, painted like a swan, rests on a stand we made from plywood cut on the water jet. Our first paint job was uneven and left bubbles on the surface, which increased drag. We wiped it down and repainted it to improve the finish.</p>
 <!-- END EDIT -->
 </div>
 <div class="media">
@@ -145,7 +145,7 @@
 <div class="split">
 <div class="prose">
 <!-- EDIT: The Brinleys text -->
-<p>Our group with our rocket before launch. In the background, the Santa Fe Dam holds our rocket launch stand.</p>
+<p>Our group with the rocket before launch. The Santa Fe Dam is in the background, behind the launch stand.</p>
 <!-- END EDIT -->
 </div>
 <div class="media">
@@ -164,7 +164,7 @@
 <div class="sub-head"><h3>After Landing</h3><dl class="specs small"><div><dt>Apogee</dt><dd>~2,500 ft</dd></div></dl></div>
 <div class="prose">
 <!-- EDIT: After Landing text -->
-<p>We achieved an apogee of around 2,500 feet, a program record. A slow-motion view of the launch can be found <a href="https://youtube.com/shorts/Jh5rgcsfbIA" target="_blank" rel="noopener">here</a>. However, earlier on launch day, our parachute came out because it had not been epoxied properly into the fuselage. We tried to use 5-minute epoxy to put it back in, but it could only do so much, and it ripped out on deployment. The egg did not survive, and neither did the 3D-printed nose cone. However, we were impressed with the fuselage's general structure after this impact, as it appeared to be minimally damaged.</p>
+<p>The rocket reached an apogee of around 2,500 feet, a program record. A slow-motion view of the launch is <a href="https://youtube.com/shorts/Jh5rgcsfbIA" target="_blank" rel="noopener">here</a>. Earlier on launch day, the parachute had come out because it was not epoxied properly into the fuselage. We tried to put it back with 5-minute epoxy, but the repair failed and the parachute ripped out on deployment. The egg did not survive, and neither did the 3D-printed nose cone. The fuselage appeared to have minimal damage from the impact, which impressed us.</p>
 <!-- END EDIT -->
 </div>
 </div>

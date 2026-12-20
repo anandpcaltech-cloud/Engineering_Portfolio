@@ -1,6 +1,6 @@
 # Copy rewrite review
 
-Status: **proposed, not applied.** Nothing in the HTML has changed. For each section below, reply with **approve**, **edit** (with your wording) or **reject**. I will then apply only the approved sections to the `<!-- EDIT -->` blocks.
+Status: **applied except the held sections below.** Held sections keep their current text until the `[NEEDS]` facts are supplied. Applied sections are already in the HTML `<!-- EDIT -->` blocks.
 
 Rules followed (from the redesign spec, section 5): no new facts, every existing number and failure kept, "I" only where your text says "I", "we" kept for team work, no banned words. Where a stronger sentence needs a fact the site does not contain, the text carries a `[NEEDS: ...]` marker and is listed here.
 
@@ -30,7 +30,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > Freshman at Caltech studying Mechanical Engineering with an Aerospace Engineering minor.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -50,7 +50,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Needs from you:** "robotics in Chemistry" is kept exactly as you wrote it. Is that the phrase you want, or did you mean something like "robotics and chemistry"?
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -64,7 +64,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > In 2025-2026 I worked on Foothill SuperMileage, a new branch of Foothill Racing. The Shell Eco-Marathon allowed each school two entries, one in the prototype category and one in the urban concept category.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -78,7 +78,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > Our rocket reached an apogee of around 2,500 feet, a program record. Earlier in the program we built a two-wheeled robot that balanced using PID control.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -92,7 +92,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > In my senior year, three close friends and I maintained the engineering workshop for the students who followed us. Our teacher had acquired $10,000 for a new 3D printing setup, and we designed and ordered it.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -110,7 +110,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Needs from you:** Racing result section says Foothill Racing competed in the ICE Urban Concept category, but this intro says Racing was the prototype entry. Which is correct? The proposed text follows the intro.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -124,7 +124,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > The chassis is the mounting point for everything else on the car, so it had to be strong and light. I worked mostly on the chassis this year because I had the most experience with it from last year. We considered three designs. A carbon fiber monocoque was too complex for our skill level, so we dropped it. A space frame in aluminum would be light but very expensive, because there are no local suppliers. A steel space frame is heavier but very cheap. Funding was a constraint, so we chose the steel space frame. The chassis also carries the mounting points for the steering and braking systems and other components.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -138,7 +138,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > We bought the tubes in 6 ft stock and cut the angles and lengths. This image shows the test fit: a dry assembly with the pieces laid on top of each other, so we knew everything would fit before we welded it.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -154,7 +154,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Needs from you:** Welding process (MIG, TIG or stick).
 
-**Decision:** approve / edit / reject
+**Decision:** HELD, needs your facts (see above)
 
 ---
 
@@ -168,7 +168,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > This CAD shows the space frame we planned. We ran FEA on it and confirmed a safety factor greater than 3; the minimum safety factor on this model was 8. We left the tubes as they were instead of cutting tubes to save weight, as an extra safety precaution.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -182,7 +182,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > This photo compares the partly fabricated frame with the CAD model. The tolerance on the entire frame ended up around 0.01 in, far better than we expected. We think the extensive test fitting, measuring and jigging held the dimensions.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -196,7 +196,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > As an exercise in in-house manufacturing, we made the entire steering system ourselves on our Tormach 1100M. I machined all of these parts, most of them after several attempts. The image shows one side of the steering knuckle assembly. We built a basic Ackermann steering system. We chose not to build suspension for two reasons: the track was already fairly level, and the added complexity would likely not have helped the team at this stage.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -212,7 +212,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Needs from you:** What you changed about clamping or workholding after this failure.
 
-**Decision:** approve / edit / reject
+**Decision:** HELD, needs your facts (see above)
 
 ---
 
@@ -226,7 +226,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > This is one of the final steering brackets we made. It took three operations to cut away all the material. I like how it turned out, and I'm proud of the work it took to machine it.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -240,7 +240,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > This is the assembled steering system, without the braking system. It has the steering knuckle, axle and holder, plus two 3D-printed washers that reduce friction when steering.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -254,7 +254,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > This is one of the most complex parts I have machined. It is a five-axis CNC job, and I had to improvise a way to hold it on our three-axis machine. The knuckle went into the car and held up well. The hardest step was cutting the axle: I had to make sure it was perfectly vertical on a round surface before cutting.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -268,7 +268,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > The brake system is the part of this year's car I am most proud of. Last year's frame failed in part because it left no space for the brake discs or calipers. Packaging mattered even more this year. Most solutions needed the caliper to rotate with the disc and stay rigid, or it risked hitting the disc. I designed a custom part, shown in red in the screenshot, that mounts the caliper to the steering knuckle without hitting the wheels. It mounts on a bolt that is not round, so when the bolt rotates with the steering knuckle, the brake system rotates with it.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -282,7 +282,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > This was an initial 3D print of the caliper mount, made to check that everything fit without obstruction. It worked decently. We then removed a little material to allow a larger steering angle, which met the turning radius requirement the organizers set.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -298,7 +298,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Needs from you:** Which material and infill the final brake mount used, and how it was tested.
 
-**Decision:** approve / edit / reject
+**Decision:** HELD, needs your facts (see above)
 
 ---
 
@@ -312,7 +312,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > The powertrain subteam selected the engine and made it run. We chose a Honda GX35 because it is small, which helps fuel efficiency, and still has enough horsepower to get the car to 30 mph. The subteam also chose a gear ratio of around 11:1 from the engine output to the wheel, and I machined a custom clutch plate for it. We also had to convert the carbureted engine to electronic fuel injection (EFI), which nobody on the team had done before. We 3D printed and sealed adapter plates and connected the cheapest throttle body we could find, and eventually the engine started and ran.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -326,7 +326,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > The electronics team built a low-voltage power system for the car, safety interlocks and fuses, and sensor wiring, and integrated the data kit that the Shell Eco-Marathon provides at competition. The hardest job was manually tuning the whole EFI system, and we spent many long hours working through data tables. We started with a Speeduino board, an Arduino-based custom EFI controller often used on older cars such as Mazda Miatas and on large hobby engine conversions. Nobody had converted this 35cc lawnmower engine to EFI, so we had to guess at and modify every table. The engine gave us little data about why it would not fire, so we constantly felt and smelled the fuel lines to work out where the fuel was going. We also made custom sensor mounts that read the built-in flywheel, which saved weight and complexity on an already modified engine.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -340,7 +340,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > The competition rules required the engine to start automatically at the push of a button. The engine is small and had never been used this way, so no starter was available on the market. I designed one using a compound gear train with an 8:1 reduction, which lets the starter motor spin the engine fast enough for the EFI to fire. We used leftover chain and the bolts supplied with the engine. A one-way bearing makes it work: it spins freely when power is applied to the inside and locks when power is applied to the outside. The starter motor drives the outside and spins the engine up until it fires. Then the engine drives the inside under its own power, which disconnects the motor.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -354,7 +354,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > We partly paused the project in April 2026 so members could study for and take AP exams, and we worked on the body panels only occasionally. The image shows the car at that stage. Most of it was finished and it rolled. We still had to make the fiberglass body panels, including the floor, machine the rear sprocket, and finish a few more details before the car could move under its own power. We were proud of how far we had come, given how many parts we made in-house. The team continues to work on the vehicle through the 2026-2027 season.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -368,7 +368,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > We made much of our progress on the body panels over the summer by 3D printing molds. We printed many of the larger molds in sections; the image shows the engine cover mold partly assembled. When we finished with the molds, we shredded and recycled the plastic to limit waste. The floor is a sandwich layup: two fiberglass sheets on each side of a 3/8" foam core. Most other panels are non-structural, so we made them from a layup of three laminated sheets of fiberglass fabric. A few pieces, mainly the engine bulkhead, are a sandwich of two fiberglass sheets on one side, 1/8" foam core, and one fiberglass sheet on the other.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -384,7 +384,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Needs from you:** Category: this says ICE Urban Concept, but the Introduction says Racing was the prototype entry. Confirm which.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -400,7 +400,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > In the spring of my sophomore year of high school, I wanted to build something no one had built before. I designed a car, shown in the image, similar to a Formula SAE car and meant to house a motorcycle motor. I soon realized I was out of my depth and that it would not work. I found another competition instead, the Shell Eco-Marathon, where the goal is the most fuel-efficient car, not the fastest. I dedicated my junior and senior years of high school to this project.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -414,7 +414,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > The chassis was the structural component of the vehicle. This year it was designed as a box that the body panels could mount to. We used 2x4 wood planks to hold both sides of the frame square before finalizing the welds, but that did not work well and the frame was visibly off-center. We also had only an angle grinder for cuts, so the cuts were not straight. I taught myself to weld from YouTube videos, on a broken welder, which put a lot of heat into the frame and caused significant thermal distortion.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -428,7 +428,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > We had not planned how to mount the engine, so we designed and fabricated a custom engine mounting plate. It was plenty strong but could have been much lighter.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -442,7 +442,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > I had never worked on anything automotive. I found an old lawnmower online that did not work, and I had to get it. The image shows its engine. It would not start no matter what we tried, so we decided to take it apart, clean it and do routine maintenance. With the help of an extremely experienced senior, we took the engine apart, inspected it, learned about it and cleaned it. After we changed the oil, oil filters, air filters and more, the engine ran for the first time in a long while.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -456,7 +456,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > We had just started the club and were short on funds, so we bought the cheapest engine we could find on AliExpress, which happened to be a diesel. It was large, which was not ideal, but it was enough to make the car work. The rules required an automatic starter, so I bought and installed an AliExpress kit that made the engine push-to-start. We also removed the standard exhaust, which restricted airflow a lot, and fitted a new exhaust pipe. The photo shows these modifications.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -470,7 +470,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > To transmit power as efficiently as possible, we bought a CVT from AliExpress. It was designed for a different shaft diameter than the engine, so we machined a custom Woodruff key on a manual mill from steel we had lying around. The photos show the key and the engine with the CVT mount.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -484,7 +484,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > We did not make it to the Shell Eco-Marathon this year. We did get a car rolling under its own power, the first vehicle to roll out of our engineering shop, and I will always be proud of that. It helped the engineering department secure far more funding, so we can keep teaching other students for years. It was also a year of building and of meeting new people, who I knew would keep the club in good hands.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -500,7 +500,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > For our final project in the mechatronics section of the program, we built a two-wheeled robot that balanced using PID control. We tuned the PID system over two weeks until the robot stood upright. The goal was for it to run a path with many obstructions in an orderly way and as fast as possible. We used a simple algorithm: the robot turns right each time until a pathway is unblocked, excluding the path it came from. This worked well. We also had to slow the robot down significantly, because at higher speed it could not stop in time and hit the obstacles. The video shows our robot running the path.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -514,7 +514,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > Before building the rocket, we ran an experiment to check how closely the motor matched its specification and to see how it burned. We used a 12 in aluminum bar with a bending sensor at the end to measure deflection, and calculated the force at the end of the bar, which is the motor's force, from that deflection. In the graph, blue is the noisy data and red is a moving average of the force. The motor matched its data specs well, so we used the default OpenRocket configuration for a C6-5 motor.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -528,7 +528,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > We designed the entire rocket in OpenRocket, then made the body from two layers of carbon fiber wrapped around a 1.25 in mandrel and cured overnight in an autoclave. Removing the body from the mandrel was difficult. We put the body and mandrel in a freezer so the aluminum would shrink more than the carbon fiber, which made removal easier. We also drilled two holes and added mounting pins to line the rocket up on the launch stand.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -542,7 +542,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > We planned to waterjet the fins out of plywood, but the machine was having difficulties when we needed them. We laser-cut the fins instead and epoxied them onto the body.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -556,7 +556,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > We epoxied two bulkheads into the body. The inner one has a small hole so the ejection charge fires in the opposite direction, and we used tape to reduce the opening, which made the motor a tighter fit. We also added a metal retaining pin so the motor does not eject when the parachute ejection charge fires.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -570,7 +570,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > A stable rocket was a requirement to launch, which means the center of gravity must be ahead of the center of pressure. We tested this by creating a locking point at the center of gravity. The video below shows the test. The rocket returned to its original orientation, so it was stable and cleared for launch.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -584,7 +584,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > The finished rocket, painted like a swan, rests on a stand we made from plywood cut on the water jet. Our first paint job was uneven and left bubbles on the surface, which increased drag. We wiped it down and repainted it to improve the finish.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -598,7 +598,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > Our group with the rocket before launch. The Santa Fe Dam is in the background, behind the launch stand.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -614,7 +614,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Needs from you:** Confirm what was not epoxied properly: the parachute itself, or its shock cord or mount.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -630,7 +630,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > In my senior year, three close friends and I maintained the engineering workshop so it would work for the students who followed us. Our teacher had acquired $10,000 for a new 3D printing setup, and we designed and ordered it: Bambu Labs printers, filament dryers and multi-material filament support. We also set up a server that lets students start 3D prints from home if the printer is empty. We fixed and tuned all 4 CNCs in the workshop for the Computer Integrated Manufacturing course, and set up laser cutters, power tools, welders and more. We became unofficial teaching assistants, instructed students on using the workshop, and wrote safety quizzes so students knew how to use the machines safely. All four of us completed OSHA certification, the first at our school, which made the workshop safer.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -646,7 +646,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Needs from you:** Source says "I cut a variety of machines ... including Aluminum, Steel, and Stainless Steel". The proposal assumes you meant materials. Confirm.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -664,7 +664,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 >
 > [Here](https://youtube.com/shorts/OE0PhxEDpf0) is a video of the conveyor belt system, and [here](https://youtube.com/shorts/r0junIoHhkc) is a video of the first time we got the robotic arms to move.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -678,7 +678,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > Our first project in CIM (Computer Integrated Manufacturing) was building an AGV. AGVs carry materials around assembly lines, which frees workers, but like all machines they are dangerous. We built a robot that follows a line forward and backward, stops at the hash marks for a set time to simulate unloading material, and reverses back to the origin. It also stops automatically if anybody crosses in front of it. We based it on VEX V5 because VEX was plentiful in our engineering department. [Here](https://www.youtube.com/shorts/dKQxu4za6rA) is a video of the robot running.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -692,7 +692,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > We were tasked with designing a glider for the longest distance using a simulation to estimate flight length. We built the glider, matched the simulation results as closely as we could, and then modified the glider by experiment. Through iterative modifications we got it to fly over 100 feet. [Here](https://www.youtube.com/watch?v=C3osTM75EOQ) is a video of the glider in flight.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -708,7 +708,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Needs from you:** How large the difference between wind tunnel and simulation was, or the drag result.
 
-**Decision:** approve / edit / reject
+**Decision:** HELD, needs your facts (see above)
 
 ---
 
@@ -722,7 +722,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > My team and I built a car that combined solar energy and fuel cell energy to race against other teams. This came at the end of a unit on renewable energy sources. We made many radical design changes, as is common in the engineering design process, and I learned a lot about team and deadline management. It was one of the first competition projects I have done, and I really enjoyed it.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -736,7 +736,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > This project was my introduction to VEX robotics. My partner and I built a vehicle that moves back and forth and stops when it hits a mark. We learned about various VEX parts, such as a line follower, and how to write in-depth programs that run in an infinite loop. It taught me how to think about robots so I can build them better.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -752,7 +752,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > I am an undergraduate at Caltech working toward a mechanical engineering degree, hopefully with an aerospace engineering minor. I hope to do research in an aerospace engineering lab. After Caltech I hope to work toward a PhD in mechanical or aerospace engineering, with a focus on space technology.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -766,7 +766,7 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > I have watched Star Trek since I was a child, and many of the technologies once considered science fiction are now almost real. In the series, every ship was assembled in space using robotics, which allows cheaper and more efficient transport of materials into space. Prosthetics and medication are also far more advanced in the series than they are now, largely because of the series' advanced robotic capabilities. Distinguished professors at Caltech are researching both of these topics, and far more, and I hope to work under them during my undergraduate years.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---
 
@@ -780,6 +780,6 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 > I have just started my freshman year, so I am not sure what I want to do in my career. I have always liked spacecraft and hope to work on them. I also want to work on robotics in space, where conditions are so different that the challenges would be difficult but exciting. I have also dreamed of working in Formula 1, a sport where teams think around the rules, find loopholes, and work together to build the best possible car. That would teach me to work under pressure and think creatively, which I will need in whatever career I pursue.
 
-**Decision:** approve / edit / reject
+**Decision:** applied
 
 ---

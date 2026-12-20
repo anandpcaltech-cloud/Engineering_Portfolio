@@ -11,7 +11,7 @@
       "id": "supermileage-2025-26",
       "title": "SuperMileage 2025-26",
       "dates": "2025-2026 Season",
-      "summary": "In the 2025-2026 school year, I worked on a new branch of Foothill Racing, Foothill SuperMileage.  At the time, two entries were allowed from each school into the Shell Eco-Marathon, one in the prototype category and one in the urban concept category.",
+      "summary": "In 2025-2026 I worked on Foothill SuperMileage, a new branch of Foothill Racing. The Shell Eco-Marathon allowed each school two entries, one in the prototype category and one in the urban concept category.",
       "href": "projects/supermileage-2025-26.html",
       "image": "supermileage-25/banner",
       "specs": [
@@ -38,7 +38,7 @@
       "id": "cosmos-ucla",
       "title": "COSMOS @ UCLA",
       "dates": "Jul. 2025 – Aug. 2025",
-      "summary": "We achieved an apogee of around 2,500 feet, a program record. For our final project in the mechatronics section of the program, we created a two-wheeled robot that balanced using a PID code.",
+      "summary": "Our rocket reached an apogee of around 2,500 feet, a program record. Earlier in the program we built a two-wheeled robot that balanced using PID control.",
       "href": "projects/cosmos-ucla.html",
       "image": "cosmos/finished-rocket",
       "specs": [
@@ -65,7 +65,7 @@
       "id": "high-school-cim-cnc",
       "title": "High School: CIM and CNC",
       "dates": "Foothill High School, Class of 2026",
-      "summary": "In my senior year, I worked with three close friends to maintain the engineering workshop and ensure it worked for the students who followed us.  Our teacher had acquired $10,000 for a new 3D printing setup.",
+      "summary": "In my senior year, three close friends and I maintained the engineering workshop for the students who followed us. Our teacher had acquired $10,000 for a new 3D printing setup, and we designed and ordered it.",
       "href": "projects/high-school.html#cim",
       "image": "high-school/hero",
       "specs": [
