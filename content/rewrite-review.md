@@ -1,6 +1,6 @@
 # Copy rewrite review
 
-Status: **applied except the held sections below.** Held sections keep their current text until the `[NEEDS]` facts are supplied. Applied sections are already in the HTML `<!-- EDIT -->` blocks.
+Status: **all sections applied.** Four sections (Welding Jig, Failed Steering Knuckle Holder, Brake Mount on the Vehicle, 787 Airfoil Design) were published without the extra details they would have needed; add those facts later if you want them. Applied sections are already in the HTML `<!-- EDIT -->` blocks.
 
 Rules followed (from the redesign spec, section 5): no new facts, every existing number and failure kept, "I" only where your text says "I", "we" kept for team work, no banned words. Where a stronger sentence needs a fact the site does not contain, the text carries a `[NEEDS: ...]` marker and is listed here.
 
@@ -8,13 +8,9 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 - **index.html / About Me:** "robotics in Chemistry" is kept exactly as you wrote it. Is that the phrase you want, or did you mean something like "robotics and chemistry"?
 - **supermileage-2025-26.html / Introduction:** Racing result section says Foothill Racing competed in the ICE Urban Concept category, but this intro says Racing was the prototype entry. Which is correct? The proposed text follows the intro.
-- **supermileage-2025-26.html / Welding Jig:** Welding process (MIG, TIG or stick).
-- **supermileage-2025-26.html / Failed Steering Knuckle Holder:** What you changed about clamping or workholding after this failure.
-- **supermileage-2025-26.html / Brake Mount on the Vehicle:** Which material and infill the final brake mount used, and how it was tested.
 - **supermileage-2025-26.html / Foothill Racing 2025-2026:** Category: this says ICE Urban Concept, but the Introduction says Racing was the prototype entry. Confirm which.
 - **cosmos-ucla.html / After Landing:** Confirm what was not epoxied properly: the parachute itself, or its shock cord or mount.
 - **high-school.html / Tormach 1100M:** Source says "I cut a variety of machines ... including Aluminum, Steel, and Stainless Steel". The proposal assumes you meant materials. Confirm.
-- **high-school.html / 787 Airfoil Design:** How large the difference between wind tunnel and simulation was, or the drag result.
 
 ---
 
@@ -150,11 +146,9 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Proposed**
 
-> We welded the entire chassis in-house, using 3D-printed jigs and magnets to hold the pieces in place. We tacked every joint first, which put minimal heat into the plastic prints. We then removed the chassis from the wood board and fully welded the remaining joints. We welded the engine bay hubs only after the front half was done, so the wheel would sit straight and thermal deformation of the steel would not move it. We followed OSHA procedures throughout. Welding process: [NEEDS: MIG, TIG or stick].
+> We welded the entire chassis in-house, using 3D-printed jigs and magnets to hold the pieces in place. We tacked every joint first, which put minimal heat into the plastic prints. We then removed the chassis from the wood board and fully welded the remaining joints. We welded the engine bay hubs only after the front half was done, so the wheel would sit straight and thermal deformation of the steel would not move it. We followed OSHA procedures throughout.
 
-**Needs from you:** Welding process (MIG, TIG or stick).
-
-**Decision:** HELD, needs your facts (see above)
+**Decision:** applied
 
 ---
 
@@ -208,11 +202,9 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Proposed**
 
-> This was one of my first metal parts on the CNC at our school. I clamped the unsupported section at the front, which deformed the part, and the end mill cut into a side it should not have cut. The part became scrap, and it was a good lesson in workholding. [NEEDS: what you changed about clamping afterward].
+> This was one of my first metal parts on the CNC at our school. I clamped the unsupported section at the front, which deformed the part, and the end mill cut into a side it should not have cut. The part became scrap, and it was a good lesson in workholding.
 
-**Needs from you:** What you changed about clamping or workholding after this failure.
-
-**Decision:** HELD, needs your facts (see above)
+**Decision:** applied
 
 ---
 
@@ -294,11 +286,9 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Proposed**
 
-> This image shows another prototype mount, printed and fitted to the vehicle before the brake caliper was mounted. We tried different infills and infill densities to test whether PETG or other 3D-printed materials would do the job. [NEEDS: which material and infill you chose, and how it was checked].
+> This image shows another prototype mount, printed and fitted to the vehicle before the brake caliper was mounted. We tried different infills and infill densities to test whether PETG or other 3D-printed materials would do the job.
 
-**Needs from you:** Which material and infill the final brake mount used, and how it was tested.
-
-**Decision:** HELD, needs your facts (see above)
+**Decision:** applied
 
 ---
 
@@ -704,11 +694,9 @@ Rules followed (from the redesign spec, section 5): no new facts, every existing
 
 **Proposed**
 
-> A team of two designed an airfoil to reduce drag in cruise, using real data from a Boeing 787 as constraints. We designed it with fluid dynamics simulations, built it from wood and foam, and tested it in a wind tunnel. We collected data and analyzed the differences between the wind tunnel and the simulation. [NEEDS: how large the difference was, or the drag result].
+> A team of two designed an airfoil to reduce drag in cruise, using real data from a Boeing 787 as constraints. We designed it with fluid dynamics simulations, built it from wood and foam, and tested it in a wind tunnel. We collected data and analyzed the differences between the wind tunnel and the simulation.
 
-**Needs from you:** How large the difference between wind tunnel and simulation was, or the drag result.
-
-**Decision:** HELD, needs your facts (see above)
+**Decision:** applied
 
 ---
 
