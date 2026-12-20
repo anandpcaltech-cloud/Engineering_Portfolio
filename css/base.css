@@ -1,69 +1,65 @@
-/* base.css: tokens, type, layout. Components live in components.css. */
+/* base.css: tokens, type, layout. Components live in components.css.
+   Dark is the default theme. Light values apply with [data-theme="light"]. */
 
 @font-face {
-  font-family: "Fraunces";
-  src: url("../fonts/fraunces-latin-wght-normal.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
+  font-family: "Montserrat";
+  src: url("../fonts/montserrat-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900; font-style: normal; font-display: swap;
 }
 @font-face {
-  font-family: "Inter";
-  src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
+  font-family: "JetBrains Mono";
+  src: url("../fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
 }
 @font-face {
-  font-family: "IBM Plex Mono";
-  src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
+  font-family: "JetBrains Mono";
+  src: url("../fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
 }
 
 :root {
-  --bg: #f6f4ef;
-  --bg-2: #ece9e1;          /* skeletons, spec strips */
-  --ink: #1b1b1a;
-  --ink-2: #5d5b56;         /* secondary text, 6.2:1 on --bg */
-  --rule: #d6d2c8;
-  --accent: #e5571b;        /* fills, active pill, focus rings */
-  --accent-ink: #b03a0c;    /* accent as text: 5.5:1 on --bg */
-  --on-accent: #1b1b1a;
+  --bg: #000000;
+  --surface: #0d0e10;
+  --surface-2: #16181c;
+  --line: rgba(255, 255, 255, .10);
+  --text: #f2f4f6;
+  --text-dim: #9aa1a9;
+  --text-faint: #7d848c;      /* spec #5d636b is 3.5:1; this is 4.7:1 or better on every surface */
+  --accent: #17b3cf;
+  --accent-ink: #001318;      /* text on an accent fill */
+  --glow: #2a6fdb;
+  --nav-blur-bg: rgba(13, 14, 16, .70);
+  --wash: .25;                /* strength of the blue section wash */
 
-  --serif: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --sans: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
   --ease: cubic-bezier(.2, .8, .2, 1);
-  --measure: 68ch;
-  --wide: 1160px;
-  --gutter: clamp(1rem, 4vw, 2rem);
-  --header-h: 3.5rem;       /* updated by motion.js */
-  --pills-h: 0px;           /* set to the pill bar height on pages that have one */
-  color-scheme: light;
-}
-
-:root[data-theme="dark"] {
-  --bg: #121212;
-  --bg-2: #1e1e1d;
-  --ink: #e8e6e1;
-  --ink-2: #a8a59e;
-  --rule: #34332f;
-  --accent-ink: #e5571b;    /* 5.1:1 on #121212 */
+  --measure: 64ch;
+  --wide: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 2rem);
+  --r-card: 24px;
+  --r-btn: 10px;
+  --r-nav: 16px;
+  --sec-pad: clamp(96px, 12vw, 160px);
+  --header-h: 5rem;           /* set by motion.js */
+  --pills-h: 0px;             /* set by motion.js on pages with a pill bar */
   color-scheme: dark;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #121212;
-    --bg-2: #1e1e1d;
-    --ink: #e8e6e1;
-    --ink-2: #a8a59e;
-    --rule: #34332f;
-    --accent-ink: #e5571b;
-    color-scheme: dark;
-  }
+
+:root[data-theme="light"] {
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --surface-2: #e9edf2;
+  --line: rgba(10, 20, 30, .12);
+  --text: #0b0d10;
+  --text-dim: #4a525c;
+  --text-faint: #5b636c;      /* spec #7a828c is 3.6:1; this is 5.2:1 or better */
+  --accent: #077488;          /* spec #0a8aa3 is 3.7:1 as text and 4.06:1 under white; this is 5.0:1 / 5.4:1 */
+  --accent-ink: #ffffff;
+  --nav-blur-bg: rgba(255, 255, 255, .70);
+  --wash: 0;
+  color-scheme: light;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -71,63 +67,64 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-to
 body {
   margin: 0;
   background: var(--bg);
-  color: var(--ink);
+  color: var(--text-dim);
   font-family: var(--sans);
-  font-size: clamp(1.0625rem, 1rem + .2vw, 1.125rem);   /* 17 to 18 px */
-  line-height: 1.6;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
+@media (min-width: 760px) { body { font-size: 18px; } }
 img, video, iframe { max-width: 100%; display: block; }
-h1, h2, h3 {
-  font-family: var(--serif);
-  font-weight: 560;
-  line-height: 1.15;
-  letter-spacing: -.01em;
-  margin: 0;
-  text-wrap: balance;
-}
-h1 { font-size: clamp(2.1rem, 1.4rem + 3.2vw, 3.6rem); }
-h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.3rem); }
-h3 { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); }
+
+h1, h2, h3 { font-family: var(--sans); font-weight: 400; color: var(--text); margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(40px, 5vw + 1rem, 72px); line-height: 1.1; letter-spacing: -.01em; }
+h2 { font-size: clamp(30px, 3vw + 1rem, 48px); line-height: 1.15; letter-spacing: -.01em; }
+h3 { font-size: clamp(26px, 2vw + 1rem, 36px); line-height: 1.2; font-weight: 500; }
+.sub h3 { font-size: clamp(22px, 1.4vw + 1rem, 30px); }
 p { margin: 0 0 1em; }
-a { color: var(--accent-ink); text-underline-offset: .18em; text-decoration-thickness: .08em; }
-a:hover { text-decoration-thickness: .14em; }
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
-.skip {
-  position: absolute; left: .5rem; top: -4rem; z-index: 100;
-  background: var(--ink); color: var(--bg); padding: .5rem .8rem; border-radius: 4px;
+
+a { color: var(--accent); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.skip { position: absolute; left: .75rem; top: -5rem; z-index: 100; background: var(--accent); color: var(--accent-ink); padding: .6rem 1rem; border-radius: var(--r-btn); font-family: var(--mono); }
+.skip:focus { top: .75rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* Bracket label: the signature eyebrow */
+.label {
+  margin: 0 0 1rem; font-family: var(--mono); font-weight: 400; font-size: 13px; line-height: 1.4;
+  letter-spacing: .02em; color: var(--text-faint);
 }
-.skip:focus { top: .5rem; }
-.sr-only {
-  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
-  clip: rect(0 0 0 0); white-space: nowrap; border: 0;
-}
+@media (min-width: 760px) { .label { font-size: 15px; } }
 
 /* Layout */
 .wrap { width: 100%; max-width: calc(var(--wide) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
-.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 1.5rem; }
 .prose { max-width: var(--measure); }
 .prose > :last-child { margin-bottom: 0; }
-main { display: block; padding-bottom: 4rem; }
+main { display: block; }
 
-.page-head { padding-block: clamp(2rem, 6vw, 4.5rem) clamp(1rem, 3vw, 2rem); }
-.page-head .eyebrow { font-family: var(--mono); font-size: .85rem; color: var(--ink-2); margin: 0 0 .75rem; letter-spacing: .02em; }
-.page-head .lede { font-size: 1.2em; max-width: 44ch; margin: 1rem 0 0; color: var(--ink-2); }
-.page-head .note { margin: 1.25rem 0 0; max-width: var(--measure); }
+.page-head { padding-block: clamp(56px, 8vw, 112px) clamp(24px, 4vw, 48px); }
+.page-head .note { margin: 1.5rem 0 0; max-width: var(--measure); }
 
-.sec { padding-block: clamp(2rem, 5vw, 3.5rem); border-top: 1px solid var(--rule); }
-.sec > .sec-head { margin-bottom: 1.25rem; }
-.sec > .sec-head + .prose, .sec .sub > .sub-head + .prose { margin-top: 0; }
-.sub { margin-top: 2.25rem; }
-.sub > .sub-head { margin-bottom: .75rem; }
-.sec .prose + figure, .sec figure + .prose, .sec .media + .prose, .sec .prose + .media { margin-top: 1.5rem; }
+.sec { position: relative; padding-block: var(--sec-pad); border-top: 1px solid var(--line); }
+.sec > .sec-head { margin-bottom: 2rem; }
+.sub { margin-top: 3.5rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
+.sub > .sub-head { margin-bottom: 1rem; }
+.sec .prose + figure, .sec figure + .prose, .sec .media + .prose, .sec .prose + .media { margin-top: 1.75rem; }
 
 @media (min-width: 900px) {
-  .split { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 1.5rem; align-items: start; }
+  .split { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 3rem; align-items: start; }
   .split > .prose { grid-column: 1 / span 7; }
   .split > .media { grid-column: 8 / -1; margin-top: 0 !important; }
 }
 
-.site-footer { border-top: 1px solid var(--rule); padding-block: 2rem 3rem; color: var(--ink-2); font-size: .95rem; }
-.site-footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
-.site-footer .foot-title { font-family: var(--mono); font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 .5rem; }
+/* Centered section intro (home page) with optional blue wash */
+.intro { position: relative; text-align: center; max-width: 52rem; margin: 0 auto 4rem; isolation: isolate; }
+.intro .prose { margin-inline: auto; text-align: left; }
+.wash::before {
+  content: ""; position: absolute; z-index: -1; left: 50%; top: -6rem; width: min(900px, 100vw); height: 28rem;
+  transform: translateX(-50%); pointer-events: none; opacity: var(--wash);
+  background: radial-gradient(closest-side, var(--glow), transparent);
+}

@@ -72,7 +72,8 @@ The live Google Sites page lists none, so none are shown. To add them:
 - `js/render.js`: image placeholders and fade-in, the full-screen viewer, tap-to-play YouTube.
 - `js/motion.js`: dark mode toggle, phone menu, section pills, fade-up on scroll, button effects. All of it switches off or shrinks when the device asks for reduced motion.
 - `content/site.json`: image list, video IDs, report links, project cards, contact. It never holds body text; the page text lives in the HTML so it works with JavaScript off. If `site.json` cannot be loaded (for example when opening files straight from disk), the pages still work from their own HTML.
-- `fonts/`: Fraunces, Inter and IBM Plex Mono, self-hosted (licences included).
+- `fonts/`: Montserrat and JetBrains Mono, self-hosted (licences included).
+- Look: dark by default; the toggle in the header switches to light and remembers the choice. Colours and sizes are variables at the top of `css/base.css`.
 - `404.html`: the page GitHub shows for a wrong address.
 
 ## Turn on GitHub Pages

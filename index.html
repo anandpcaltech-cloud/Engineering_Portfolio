@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anand's Engineering Portfolio</title>
 <meta name="description" content="Engineering portfolio of Anand, a Caltech freshman majoring in Mechanical Engineering with an Aerospace Engineering minor.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark light">
 <script>(function(d){var r=d.documentElement;r.className='js';try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')r.setAttribute('data-theme',t)}catch(e){}})(document)</script>
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/components.css">
@@ -15,89 +15,124 @@
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header">
-<div class="wrap bar">
-<a class="brand" href="index.html">Anand's Engineering Portfolio</a>
+<div class="bar">
+<a class="brand" href="index.html">Anand P.</a>
 <nav class="nav" id="site-nav" aria-label="Main">
 <ul>
-<li><a href="index.html" aria-current="page">Home</a></li>
-<li><a href="resume.html">Resume</a></li>
+<li class="m-only"><a href="index.html" aria-current="page">Home</a></li>
 <li><a href="projects/cosmos-ucla.html">COSMOS @ UCLA</a></li>
 <li><a href="projects/supermileage-2025-26.html">SuperMileage 2025-26</a></li>
 <li><a href="projects/supermileage-2024-25.html">SuperMileage 2024-25</a></li>
 <li><a href="projects/high-school.html">High School Projects</a></li>
 <li><a href="goals.html">Goals</a></li>
+<li class="m-only"><a href="resume.html">Resume</a></li>
 </ul>
 </nav>
 <div class="bar-end">
-<button class="theme" type="button" role="switch" aria-checked="false" aria-label="Dark theme"><span class="thumb"></span></button>
+<a class="btn secondary btn-resume" href="resume.html"><span class="bg"></span><span class="label-t">Resume</span></a>
+<button class="theme" type="button" role="switch" aria-checked="false" aria-label="Light theme"><span class="thumb"></span></button>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
 </div>
 </div>
 </header>
 
 <main id="main">
-<div class="wrap">
-<div class="hero">
-<div class="hero-copy">
-<h1>Anand's Engineering Portfolio</h1>
+<section class="hero" aria-labelledby="hero-h">
+<div class="horizon" aria-hidden="true"></div>
+<div class="hero-top">
+<p class="label">[Caltech, Class of 2030]</p>
+<h1 id="hero-h" class="split-lines">Anand's Engineering Portfolio</h1>
+</div>
+<div class="hero-bottom">
 <!-- EDIT: Home one-line description -->
-<p class="lede">Freshman at the California Institute of Technology (Caltech)</p>
+<p class="lede">Freshman at Caltech studying Mechanical Engineering with an Aerospace Engineering minor.</p>
 <!-- END EDIT -->
 <div class="btn-row">
-<a class="btn magnetic" href="#projects"><span class="bg"></span><span class="label">View projects</span></a>
-<a class="btn secondary magnetic dl" href="https://drive.google.com/file/d/1Zl9j40CmGx1udU-gcZPq7PdT4fEL3R8e/view?usp=sharing" target="_blank" rel="noopener"><span class="bg"></span><span class="fill"></span><span class="label">Download resume</span><span class="check" aria-hidden="true">&#10003;</span></a>
+<a class="btn magnetic" href="#projects"><span class="bg"></span><span class="label-t">View projects</span><span class="arrow" aria-hidden="true">&#8594;</span></a>
+<a class="btn secondary magnetic dl" href="https://drive.google.com/file/d/1Zl9j40CmGx1udU-gcZPq7PdT4fEL3R8e/view?usp=sharing" target="_blank" rel="noopener"><span class="bg"></span><span class="fill"></span><span class="label-t">Download resume</span><span class="arrow" aria-hidden="true">&#8599;</span><span class="check" aria-hidden="true">&#10003;</span></a>
 </div>
 </div>
-<div class="hero-media">
-<figure class="slot" data-slot="home/hero" data-section="hero" style="--ar:4/3"><a class="frame" href="images/home/hero.jpg"><span class="sk" aria-hidden="true"></span><img src="images/home/hero.jpg" alt="Anand&#x27;s Engineering Portfolio" width="1600" height="1200" loading="eager" fetchpriority="high" decoding="async"></a></figure>
-</div>
-</div>
+<a class="scroll-cue" href="#projects">Scroll</a>
+</section>
 
+<div class="wrap">
 <section class="sec reveal" id="projects" aria-labelledby="projects-h">
-<div class="sec-head"><h2 id="projects-h">Projects</h2></div>
-<ul class="cards cols-3">
-<li class="card tilt">
-<figure class="slot no-viewer" data-slot="supermileage-25/banner" data-section="home-projects" style="--ar:16/10"><span class="frame"><span class="sk" aria-hidden="true"></span><img src="images/supermileage-25/banner.jpg" alt="Foothill SuperMileage 2025-2026 season" width="1600" height="1000" loading="lazy" decoding="async"></span></figure>
-<div class="body">
+<div class="intro wash">
+<p class="label">[Selected Work]</p>
+<h2 id="projects-h" class="split-lines">Projects</h2>
+</div>
+<ul class="projects">
+<li class="pcard reveal">
+<div class="pcard-body">
+<svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="6"/><circle cx="24" cy="24" r="12"/><path d="M24 6v6M24 36v6M6 24h6M36 24h6M11.3 11.3l4.2 4.2M32.5 32.5l4.2 4.2M36.7 11.3l-4.2 4.2M15.5 32.5l-4.2 4.2"/></svg>
+<p class="label">[2025-2026 Season]</p>
 <h3><a href="projects/supermileage-2025-26.html">SuperMileage 2025-26</a></h3>
-<p class="meta">2025-2026 Season</p>
-<p class="blurb">In the 2025-2026 school year, I worked on a new branch of Foothill Racing, Foothill SuperMileage.</p>
-<dl class="specs small"><div><dt>Best mileage</dt><dd>143.41 mpg</dd></div><div><dt>Min. safety factor</dt><dd>8</dd></div><div><dt>Frame tolerance</dt><dd>~0.01 in</dd></div></dl>
+<!-- EDIT: SuperMileage 2025-26 card summary -->
+<p>In 2025-2026 I worked on Foothill SuperMileage, a new branch of Foothill Racing. The Shell Eco-Marathon allowed each school two entries, one in the prototype category and one in the urban concept category.</p>
+<!-- END EDIT -->
+<ul><li>143.41 mpg best run</li><li>Minimum safety factor of 8 from FEA</li><li>~0.01 in frame tolerance</li></ul>
+<a class="tlink" href="projects/supermileage-2025-26.html">Read the build log &#8599;</a>
+</div>
+<div class="pcard-photo">
+<figure class="slot no-viewer" data-slot="supermileage-25/banner" data-section="home-projects" style="--ar:4/3"><span class="frame"><span class="sk" aria-hidden="true"></span><img src="images/supermileage-25/banner.jpg" alt="Foothill SuperMileage 2025-2026 season" width="1600" height="1200" loading="lazy" decoding="async"></span></figure>
 </div>
 </li>
-<li class="card tilt">
-<figure class="slot no-viewer" data-slot="cosmos/finished-rocket" data-section="home-projects" style="--ar:16/10"><span class="frame"><span class="sk" aria-hidden="true"></span><img src="images/cosmos/finished-rocket.jpg" alt="COSMOS rocket" width="1600" height="1000" loading="lazy" decoding="async"></span></figure>
-<div class="body">
+<li class="pcard reveal">
+<div class="pcard-body">
+<svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5c5 5 7 12 7 19v8H17v-8c0-7 2-14 7-19z"/><circle cx="24" cy="18" r="2.5"/><path d="M17 26l-6 8h6M31 26l6 8h-6M21 36l3 7 3-7"/></svg>
+<p class="label">[Jul. 2025 – Aug. 2025]</p>
 <h3><a href="projects/cosmos-ucla.html">COSMOS @ UCLA</a></h3>
-<p class="meta">Jul. 2025 – Aug. 2025</p>
-<p class="blurb">We achieved an apogee of around 2,500 feet, a program record.</p>
-<dl class="specs small"><div><dt>Apogee</dt><dd>~2,500 ft</dd></div><div><dt>Motor</dt><dd>C6-5</dd></div></dl>
+<!-- EDIT: COSMOS @ UCLA card summary -->
+<p>Our rocket reached an apogee of around 2,500 feet, a program record. Earlier in the program we built a two-wheeled robot that balanced using PID control.</p>
+<!-- END EDIT -->
+<ul><li>~2,500 ft apogee, a program record</li><li>C6-5 motor</li><li>PID tuning over 2 weeks</li></ul>
+<a class="tlink" href="projects/cosmos-ucla.html">Read the build log &#8599;</a>
+</div>
+<div class="pcard-photo">
+<figure class="slot no-viewer" data-slot="cosmos/finished-rocket" data-section="home-projects" style="--ar:4/3"><span class="frame"><span class="sk" aria-hidden="true"></span><img src="images/cosmos/finished-rocket.jpg" alt="COSMOS rocket" width="1600" height="1200" loading="lazy" decoding="async"></span></figure>
 </div>
 </li>
-<li class="card tilt">
-<figure class="slot no-viewer" data-slot="high-school/hero" data-section="home-projects" style="--ar:16/10"><span class="frame"><span class="sk" aria-hidden="true"></span><img src="images/high-school/hero.jpg" alt="Honors Computer Integrated Manufacturing" width="1600" height="1000" loading="lazy" decoding="async"></span></figure>
-<div class="body">
+<li class="pcard reveal">
+<div class="pcard-body">
+<svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="18" y="4" width="12" height="14" rx="2"/><path d="M21 18v4h6v-4M24 22v12M10 42h28M14 42v-6h20v6"/></svg>
+<p class="label">[Foothill High School, Class of 2026]</p>
 <h3><a href="projects/high-school.html#cim">High School: CIM and CNC</a></h3>
-<p class="meta">Foothill High School, Class of 2026</p>
-<p class="blurb">In my senior year, I worked with three close friends to maintain the engineering workshop and ensure it worked for the students who followed us.</p>
-<dl class="specs small"><div><dt>CNCs fixed and tuned</dt><dd>4</dd></div><div><dt>3D printing setup</dt><dd>$10,000</dd></div></dl>
+<!-- EDIT: High School: CIM and CNC card summary -->
+<p>In my senior year, three close friends and I maintained the engineering workshop for the students who followed us. Our teacher had acquired $10,000 for a new 3D printing setup, and we designed and ordered it.</p>
+<!-- END EDIT -->
+<ul><li>4 CNCs fixed and tuned</li><li>$10,000 3D printing setup</li><li>0.05 in tolerance before the fix</li></ul>
+<a class="tlink" href="projects/high-school.html#cim">Read the build log &#8599;</a>
+</div>
+<div class="pcard-photo">
+<figure class="slot no-viewer" data-slot="high-school/hero" data-section="home-projects" style="--ar:4/3"><span class="frame"><span class="sk" aria-hidden="true"></span><img src="images/high-school/hero.jpg" alt="Honors Computer Integrated Manufacturing" width="1600" height="1200" loading="lazy" decoding="async"></span></figure>
 </div>
 </li>
 </ul>
 </section>
 
 <section class="sec reveal" id="about" aria-labelledby="about-h">
-<div class="sec-head"><h2 id="about-h">About Me</h2></div>
+<div class="intro wash">
+<p class="label">[About]</p>
+<h2 id="about-h" class="split-lines">About Me</h2>
+</div>
+<div class="about-split">
 <div class="prose">
 <!-- EDIT: About Me text -->
-<p>Hi! I'm Anand, a Freshman at the California Institute of Technology (Caltech). I have been excited by anything that moves or changes form on its own for my whole life, leading me to major in Mechanical Engineering at Caltech and minor in Aerospace Engineering. Through the past few years, I have been a hands-on engineer, learning through building. Through my projects, I have learned about automotive engineering with an emphasis on fuel efficiency and autonomous robotic manufacturing. Throughout my time in university, I hope to learn more about these fields and others, like rocket propulsion and robotics in Chemistry.</p>
-<p>In my free time, I enjoy playing classical Indian (Carnatic) music, playing tennis, flying airplanes, travelling all over the world, and doing aviation photography.</p>
+<p>I'm Anand, a freshman at the California Institute of Technology (Caltech). I'm majoring in Mechanical Engineering and minoring in Aerospace Engineering. Anything that moves or changes form on its own has excited me my whole life, and I learn by building. Over the past few years my projects have taught me about automotive engineering, with an emphasis on fuel efficiency, and about autonomous robotic manufacturing. At Caltech I want to learn more about these fields and others, such as rocket propulsion and robotics in Chemistry.</p>
+<p>In my free time I play classical Indian (Carnatic) music and tennis, fly airplanes, travel all over the world, and take aviation photographs.</p>
 <!-- END EDIT -->
+</div>
+<div class="media">
+<figure class="slot" data-slot="home/hero" data-section="about" style="--ar:4/3"><a class="frame" href="images/home/hero.jpg"><span class="sk" aria-hidden="true"></span><img src="images/home/hero.jpg" alt="Anand&#x27;s Engineering Portfolio" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
+</div>
 </div>
 </section>
 
 <section class="sec reveal" id="aviation" aria-labelledby="aviation-h">
-<div class="sec-head"><h2 id="aviation-h">Aviation Photography</h2></div>
+<div class="intro">
+<p class="label">[Photography]</p>
+<h2 id="aviation-h" class="split-lines">Aviation Photography</h2>
+</div>
 <div class="prose">
 <!-- EDIT: Aviation Photography text -->
 <p>Here are some examples of my aviation photography at San Francisco International Airport (SFO).</p>
@@ -117,16 +152,43 @@
 </section>
 </div>
 </main>
+<div class="closing">
+<div class="closing-panel">
+<p class="label">[Contact]</p>
+<h2>Resume and contact</h2>
+<a class="btn secondary" href="https://drive.google.com/file/d/1Zl9j40CmGx1udU-gcZPq7PdT4fEL3R8e/view?usp=sharing" target="_blank" rel="noopener"><span class="bg"></span><span class="label-t">Download resume</span><span class="arrow" aria-hidden="true">&#8599;</span></a>
+<!-- TODO (Anand): when you have an email address, add a second button here:
+     <a class="btn secondary" href="mailto:you@example.com"><span class="bg"></span><span class="label-t">Email</span><span class="arrow" aria-hidden="true">&#8599;</span></a>
+     The live Google Sites page lists no contact details, so none are shown. -->
+</div>
+</div>
 <footer class="site-footer">
 <div class="wrap">
-<p class="foot-title">Resume and contact</p>
+<div class="foot-grid">
+<div>
+<a class="foot-brand" href="index.html">Anand P.</a>
+<!-- TODO (Anand): add icon links for GitHub, LinkedIn and email here, and in content/site.json under "contact".
+     Example:  <div class="foot-icons"><a href="mailto:you@example.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></div> -->
+</div>
+<div>
+<p class="label">[Work]</p>
 <ul>
-<li><a href="resume.html">Resume</a></li>
-<li><a href="https://drive.google.com/file/d/1Zl9j40CmGx1udU-gcZPq7PdT4fEL3R8e/view?usp=sharing" target="_blank" rel="noopener">Resume (PDF)</a></li>
-<!-- TODO (Anand): add email and LinkedIn here, and in content/site.json under "contact".
-     Example:  <li><a href="mailto:you@example.com">Email</a></li>
-     The live Google Sites page lists no contact details, so none are shown. -->
+<li><a href="projects/supermileage-2025-26.html">SuperMileage 2025-26</a></li>
+<li><a href="projects/supermileage-2024-25.html">SuperMileage 2024-25</a></li>
+<li><a href="projects/cosmos-ucla.html">COSMOS @ UCLA</a></li>
+<li><a href="projects/high-school.html">High School Projects</a></li>
 </ul>
+</div>
+<div>
+<p class="label">[About]</p>
+<ul>
+<li><a href="index.html#about">About me</a></li>
+<li><a href="goals.html">Career and Education Goals</a></li>
+<li><a href="resume.html">Resume</a></li>
+</ul>
+</div>
+</div>
+<p class="foot-legal">&copy; 2026 Anand P.</p>
 </div>
 </footer>
 </body>
