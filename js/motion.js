@@ -22,18 +22,15 @@
   window.addEventListener('resize', setHeights);
   if (window.ResizeObserver && header) new ResizeObserver(setHeights).observe(header);
 
-  // ---------- theme toggle with squash ----------
+  // ---------- theme toggle with squash (dark is the default) ----------
   var tgl = $('.theme');
   if (tgl) {
     var thumb = $('.thumb', tgl);
-    var isDark = function () {
-      var t = root.getAttribute('data-theme');
-      return t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
-    };
-    var sync = function () { tgl.setAttribute('aria-checked', isDark() ? 'true' : 'false'); };
+    var isLight = function () { return root.getAttribute('data-theme') === 'light'; };
+    var sync = function () { tgl.setAttribute('aria-checked', isLight() ? 'true' : 'false'); };
     sync();
     tgl.addEventListener('click', function () {
-      var next = isDark() ? 'light' : 'dark';
+      var next = isLight() ? 'dark' : 'light';
       root.setAttribute('data-theme', next);
       try { localStorage.setItem('theme', next); } catch (e) {}
       if (!reduce && thumb) {
@@ -44,6 +41,16 @@
       sync();
     });
   }
+
+  // ---------- nav blur once past the hero; scroll cue ----------
+  var hero = $('.hero'), cue = $('.scroll-cue');
+  var onScroll = function () {
+    var y = window.scrollY;
+    if (header) header.classList.toggle('scrolled', y > (hero ? hero.offsetHeight - header.offsetHeight - 8 : 8));
+    if (cue && y > 8) cue.classList.add('gone');
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
 
   // ---------- origin-aware mobile menu ----------
   var btn = $('.menu-btn'), nav = $('#site-nav');
@@ -88,7 +95,7 @@
     } else {
       var ro = new IntersectionObserver(function (es) {
         es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } });
-      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.02 });
+      }, { rootMargin: '0px 0px -20% 0px', threshold: 0 });
       rev.forEach(function (el) { ro.observe(el); });
     }
   }
@@ -247,5 +254,41 @@
       clearTimeout(idle);
       idle = setTimeout(function () { ang.to(0); }, 90);
     }, { passive: true });
+  }
+
+  // ---------- heading reveals: whole lines wipe up, 500 ms, 80 ms apart ----------
+  var heads = $$('h1.split-lines, h2.split-lines');
+  if (heads.length && !reduce) {
+    var hio = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in-view'); hio.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0 }) : null;
+    var split = function (h) {
+      if (h.children.length && !h.querySelector('.ln')) return;           // leave headings that hold other markup alone
+      var text = h.getAttribute('data-text') || h.textContent.replace(/\s+/g, ' ').trim();
+      h.setAttribute('data-text', text);
+      h.textContent = '';
+      var words = text.split(' '), probes = words.map(function (w, i) {
+        var s = document.createElement('span'); s.textContent = w + (i < words.length - 1 ? ' ' : ''); h.appendChild(s); return s;
+      });
+      var lines = [], top = null;
+      probes.forEach(function (s, i) {
+        if (top === null || Math.abs(s.offsetTop - top) > 4) { lines.push([]); top = s.offsetTop; }
+        lines[lines.length - 1].push(words[i]);
+      });
+      h.textContent = '';
+      lines.forEach(function (l, i) {
+        var ln = document.createElement('span'), inner = document.createElement('span');
+        ln.className = 'ln'; inner.textContent = l.join(' ') + ' '; inner.style.setProperty('--i', i);
+        ln.appendChild(inner); h.appendChild(ln);
+      });
+    };
+    var run = function () { heads.forEach(split); };
+    run();
+    heads.forEach(function (h) { if (hio) hio.observe(h); else h.classList.add('in-view'); });
+    var rt; var lastW = window.innerWidth;
+    window.addEventListener('resize', function () {
+      clearTimeout(rt);
+      rt = setTimeout(function () { if (window.innerWidth !== lastW) { lastW = window.innerWidth; run(); } }, 200);
+    });
   }
 })();
