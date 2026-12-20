@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COSMOS @ UCLA</title>
+<meta name="description" content="COSMOS at UCLA: a PID self-balancing robot and a carbon fiber rocket that reached an apogee of about 2,500 feet.">
+<meta name="color-scheme" content="light dark">
+<script>(function(d){var r=d.documentElement;r.className='js';try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')r.setAttribute('data-theme',t)}catch(e){}})(document)</script>
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<script src="../js/render.js" defer></script>
+<script src="../js/motion.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="wrap bar">
+<a class="brand" href="../index.html">Anand's Engineering Portfolio</a>
+<nav class="nav" id="site-nav" aria-label="Main">
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../resume.html">Resume</a></li>
+<li><a href="../projects/cosmos-ucla.html" aria-current="page">COSMOS @ UCLA</a></li>
+<li><a href="../projects/supermileage-2025-26.html">SuperMileage 2025-26</a></li>
+<li><a href="../projects/supermileage-2024-25.html">SuperMileage 2024-25</a></li>
+<li><a href="../projects/high-school.html">High School Projects</a></li>
+<li><a href="../goals.html">Goals</a></li>
+</ul>
+</nav>
+<div class="bar-end">
+<button class="theme" type="button" role="switch" aria-checked="false" aria-label="Dark theme"><span class="thumb"></span></button>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+</div>
+</div>
+</header>
+<nav class="pills" aria-label="Sections on this page">
+<div class="wrap">
+<div class="pills-track"><span class="pill-hl" aria-hidden="true"></span>
+<a href="#mechatronics">Mechatronics</a>
+<a href="#motor">Rocket Motor</a>
+<a href="#carbon-body">Carbon Fiber Body</a>
+<a href="#wind-tunnel">Wind Tunnel Testing</a>
+<a href="#launch">Launch</a>
+<a href="#after-landing">After Landing</a>
+</div>
+</div>
+</nav>
+<main id="main">
+<div class="wrap">
+<div class="page-head">
+<p class="eyebrow">Jul. 2025 – Aug. 2025</p>
+<h1>COSMOS @ UCLA</h1>
+</div>
+<section class="sec reveal" id="mechatronics" aria-labelledby="mechatronics-h">
+<div class="sec-head"><h2 id="mechatronics-h">Mechatronics</h2><dl class="specs"><div><dt>PID tuning</dt><dd>2 weeks</dd></div></dl></div>
+<div class="sub" id="pid-robot">
+<div class="sub-head"><h3>PID Biwheeled Robot</h3></div>
+<div class="video-wrap"><a class="video" href="https://www.youtube.com/watch?v=gZasap9v9yA" data-yt="gZasap9v9yA" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span class="video-label">Play video: PID biwheeled robot (YouTube)</span></a></div>
+<div class="prose">
+<!-- EDIT: PID Biwheeled Robot text -->
+<p>For our final project in the mechatronics section of the program, we created a two-wheeled robot that balanced using a PID code. We also tuned the PID systems over a period of two weeks to make the robot stand upright. The ultimate goal was for it to go through a path with many obstructions in an orderly fashion and as fast as possible. We implemented a simple algorithm where the robot would turn to its right every time until a pathway was unblocked, excluding the path it came from. This worked well. We also had to slow the robot down significantly to complete the path, otherwise it was unable to stop in time and would hit the obstacles. To the right is a video of our robot going through the path.</p>
+<!-- END EDIT -->
+</div>
+</div>
+</section>
+<section class="sec reveal" id="rocketry" aria-labelledby="rocketry-h">
+<div class="sec-head"><h2 id="rocketry-h">Rocketry</h2></div>
+<div class="sub" id="motor">
+<div class="sub-head"><h3>Characterising a Rocket Motor</h3><dl class="specs small"><div><dt>Motor</dt><dd>C6-5</dd></div><div><dt>Aluminum bar</dt><dd>12 in</dd></div></dl></div>
+<div class="prose">
+<!-- EDIT: Characterising a Rocket Motor text -->
+<p>Before building the rocket, we conducted an experiment to figure out how well the rocket motor stuck to the specification. We also wanted to figure out how the burn of a motor was. We used a 12 in long aluminum bar with a bending sensor at the end to calculate the deflection, and from the deflection, the force applied at the end. This would be the force of the motor. The blue in the graph to the right indicates the noisy data, while the red is a moving average of the force. Overall, the motor seemed to match the data specs pretty well, allowing us to use the default configuration in OpenRocket for a C6-5 rocket motor.</p>
+<!-- END EDIT -->
+</div>
+<figure class="slot" data-slot="cosmos/motor-thrust-graph" data-section="motor" style="--ar:4/3"><a class="frame" href="../images/cosmos/motor-thrust-graph.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/cosmos/motor-thrust-graph.jpg" alt="Experimental force against time for a C6-5 motor" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
+<figure class="slot optional" data-slot="cosmos/motor-rig" data-section="motor" style="--ar:4/3"><a class="frame" href="../images/cosmos/motor-rig.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/cosmos/motor-rig.jpg" alt="Rocket motor thrust rig" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
+<div class="video-wrap"><a class="video" href="https://www.youtube.com/watch?v=fd6XrE4XTA8" data-yt="fd6XrE4XTA8" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span class="video-label">Play video: Rocket motor test (YouTube)</span></a></div>
+</div>
+<div class="sub" id="carbon-body">
+<div class="sub-head"><h3>Carbon Fiber Rocket Body</h3><dl class="specs small"><div><dt>Carbon layers</dt><dd>2</dd></div><div><dt>Mandrel</dt><dd>1.25 in</dd></div></dl></div>
+<div class="split">
+<div class="prose">
+<!-- EDIT: Carbon Fiber Rocket Body text -->
+<p>We made our rocket body after designing the entire rocket in OpenRocket. The body was made of 2 layers of Carbon Fiber wrapped around a mandrel of 1.25". This was then cured overnight in an autoclave before being extracted. To remove the body from the mandrel was difficult, so we placed the body-mandrel combination in a freezer to cool down the aluminum, thus shrinking it more than the carbon fiber, allowing an easier removal. We also drilled two holes and added mounting pins to line the rocket on the launch stand.</p>
+<!-- END EDIT -->
+</div>
+<div class="media">
+<figure class="slot narrow" data-slot="cosmos/carbon-body" data-section="carbon-body" style="--ar:3/4"><a class="frame" href="../images/cosmos/carbon-body.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/cosmos/carbon-body.jpg" alt="Carbon fiber rocket body" width="1600" height="2133" loading="lazy" decoding="async"></a></figure>
+</div>
+</div>
+</div>
+<div class="sub" id="fins">
+<div class="sub-head"><h3>Rocket Fins</h3></div>
+<div class="split">
+<div class="prose">
+<!-- EDIT: Rocket Fins text -->
+<p>We initially planned to waterjet our fins out of plywood, but the machine was having difficulties at the time we needed the fins. Therefore, we laser-cut them and epoxied them onto the body instead.</p>
+<!-- END EDIT -->
+</div>
+<div class="media">
+<figure class="slot" data-slot="cosmos/fins" data-section="carbon-body" style="--ar:4/3"><a class="frame" href="../images/cosmos/fins.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/cosmos/fins.jpg" alt="Rocket fins" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
+</div>
+</div>
+</div>
+<div class="sub" id="bulkhead">
+<div class="sub-head"><h3>Motor Retaining Bulkhead</h3></div>
+<div class="split">
+<div class="prose">
+<!-- EDIT: Motor Retaining Bulkhead text -->
+<p>We epoxied the two bulkheads into the body. The inner one has a small hole to let the ejection charge fire in the opposite direction, and we used tape to shrink the size, making the motor a tighter fit. We also included a metal retaining pin to ensure the motor does not eject itself when the parachute ejection charge is fired.</p>
+<!-- END EDIT -->
+</div>
+<div class="media">
+<figure class="slot" data-slot="cosmos/bulkhead" data-section="carbon-body" style="--ar:4/3"><a class="frame" href="../images/cosmos/bulkhead.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/cosmos/bulkhead.jpg" alt="Motor retaining bulkhead" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
+</div>
+</div>
+</div>
+<div class="sub" id="wind-tunnel">
+<div class="sub-head"><h3>Wind Tunnel Testing</h3></div>
+<div class="prose">
+<!-- EDIT: Wind Tunnel Testing text -->
+<p>One of the requirements to launch was a stable rocket. This means that the center of gravity should be ahead of the center of pressure on this rocket. We tested this by creating a locking point at the center of gravity. The video of this can be found below. Since the rocket reverted to its original orientation, it was stable and cleared for launch.</p>
+<!-- END EDIT -->
+</div>
+<div class="video-wrap"><a class="video" href="https://www.youtube.com/watch?v=NpcKC4zXa60" data-yt="NpcKC4zXa60" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span class="video-label">Play video: Center of gravity test (YouTube)</span></a></div>
+<figure class="slot" data-slot="cosmos/wind-tunnel" data-section="wind-tunnel" style="--ar:4/3"><a class="frame" href="../images/cosmos/wind-tunnel.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/cosmos/wind-tunnel.jpg" alt="Wind tunnel testing" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
+</div>
+<div class="sub" id="finished-rocket">
+<div class="sub-head"><h3>The finished rocket, painted like a swan</h3></div>
+<div class="split">
+<div class="prose">
+<!-- EDIT: Finished rocket text -->
+<p>Our finished rocket rests upon a stand we created for it. The stand was made of plywood that was cut on the water jet. Our first paint job was uneven, resulting in bubbles on the surface, increasing drag. We wiped it down and repainted the surface to improve the finish.</p>
+<!-- END EDIT -->
+</div>
+<div class="media">
+<figure class="slot" data-slot="cosmos/finished-rocket" data-section="wind-tunnel" style="--ar:16/9"><a class="frame" href="../images/cosmos/finished-rocket.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/cosmos/finished-rocket.jpg" alt="The finished rocket" width="1600" height="900" loading="lazy" decoding="async"></a></figure>
+</div>
+</div>
+</div>
+<div class="sub" id="team">
+<div class="sub-head"><h3>"The Brinleys"</h3></div>
+<div class="split">
+<div class="prose">
+<!-- EDIT: The Brinleys text -->
+<p>Our group with our rocket before launch. In the background, the Santa Fe Dam holds our rocket launch stand.</p>
+<!-- END EDIT -->
+</div>
+<div class="media">
+<figure class="slot" data-slot="cosmos/team" data-section="wind-tunnel" style="--ar:16/9"><a class="frame" href="../images/cosmos/team.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/cosmos/team.jpg" alt="The Brinleys team with the rocket before launch" width="1600" height="900" loading="lazy" decoding="async"></a></figure>
+</div>
+</div>
+</div>
+<div class="sub" id="launch">
+<div class="sub-head"><h3>Launch</h3></div>
+<div class="video-wrap"><a class="video" href="https://www.youtube.com/watch?v=ID4FCLChDNs" data-yt="ID4FCLChDNs" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span class="video-label">Play video: Rocket launch (YouTube)</span></a></div>
+<div class="media">
+<figure class="slot narrow" data-slot="cosmos/launch" data-section="launch" style="--ar:3/4"><a class="frame" href="../images/cosmos/launch.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/cosmos/launch.jpg" alt="Launch" width="1600" height="2133" loading="lazy" decoding="async"></a></figure>
+</div>
+</div>
+<div class="sub" id="after-landing">
+<div class="sub-head"><h3>After Landing</h3><dl class="specs small"><div><dt>Apogee</dt><dd>~2,500 ft</dd></div></dl></div>
+<div class="prose">
+<!-- EDIT: After Landing text -->
+<p>We achieved an apogee of around 2,500 feet, a program record. A slow-motion view of the launch can be found <a href="https://youtube.com/shorts/Jh5rgcsfbIA" target="_blank" rel="noopener">here</a>. However, earlier on launch day, our parachute came out because it had not been epoxied properly into the fuselage. We tried to use 5-minute epoxy to put it back in, but it could only do so much, and it ripped out on deployment. The egg did not survive, and neither did the 3D-printed nose cone. However, we were impressed with the fuselage's general structure after this impact, as it appeared to be minimally damaged.</p>
+<!-- END EDIT -->
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="foot-title">Resume and contact</p>
+<ul>
+<li><a href="../resume.html">Resume</a></li>
+<li><a href="https://drive.google.com/file/d/1Zl9j40CmGx1udU-gcZPq7PdT4fEL3R8e/view?usp=sharing" target="_blank" rel="noopener">Resume (PDF)</a></li>
+<!-- TODO (Anand): add email and LinkedIn here, and in content/site.json under "contact".
+     Example:  <li><a href="mailto:you@example.com">Email</a></li>
+     The live Google Sites page lists no contact details, so none are shown. -->
+</ul>
+</div>
+</footer>
+</body>
+</html>

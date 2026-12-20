@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<!--
+  PROJECT TEMPLATE
+  1. Copy this file to projects/your-project-name.html
+  2. Change the <title>, the description, the h1, and the text inside each EDIT block.
+  3. Image files go in images/your-project/ (rename the folder). Each image needs the same name as its data-slot.
+  4. Add a card for the project in content/site.json under "cards", and a link in the nav list of every page if wanted.
+  5. Delete the sections you do not need. Keep each section id matching its pill link.
+-->
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project title</title>
+<meta name="description" content="One plain sentence naming the project and what was built.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<script>(function(d){var r=d.documentElement;r.className='js';try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')r.setAttribute('data-theme',t)}catch(e){}})(document)</script>
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<script src="../js/render.js" defer></script>
+<script src="../js/motion.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="wrap bar">
+<a class="brand" href="../index.html">Anand's Engineering Portfolio</a>
+<nav class="nav" id="site-nav" aria-label="Main">
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../resume.html">Resume</a></li>
+<li><a href="../projects/cosmos-ucla.html">COSMOS @ UCLA</a></li>
+<li><a href="../projects/supermileage-2025-26.html">SuperMileage 2025-26</a></li>
+<li><a href="../projects/supermileage-2024-25.html">SuperMileage 2024-25</a></li>
+<li><a href="../projects/high-school.html">High School Projects</a></li>
+<li><a href="../goals.html">Goals</a></li>
+</ul>
+</nav>
+<div class="bar-end">
+<button class="theme" type="button" role="switch" aria-checked="false" aria-label="Dark theme"><span class="thumb"></span></button>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+</div>
+</div>
+</header>
+<nav class="pills" aria-label="Sections on this page">
+<div class="wrap">
+<div class="pills-track"><span class="pill-hl" aria-hidden="true"></span>
+<a href="#intro">Introduction</a>
+<a href="#section-a">Section with image</a>
+<a href="#section-b">Section with two images</a>
+<a href="#section-c">Section with video</a>
+</div>
+</div>
+</nav>
+<main id="main">
+<div class="wrap">
+<div class="page-head">
+<p class="eyebrow">Dates</p>
+<h1>Project title</h1>
+</div>
+<section class="sec reveal" id="intro" aria-labelledby="intro-h">
+<div class="sec-head"><h2 id="intro-h">Introduction</h2></div>
+<div class="split">
+<div class="prose">
+<!-- EDIT: Introduction text -->
+<p>Replace this paragraph with the text from the project.</p>
+<!-- END EDIT -->
+</div>
+<div class="media">
+<figure class="slot" data-slot="your-project/banner" data-section="intro" style="--ar:16/9"><a class="frame" href="../images/your-project/banner.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/your-project/banner.jpg" alt="Project banner" width="1600" height="900" loading="lazy" decoding="async"></a></figure>
+</div>
+</div>
+</section>
+<section class="sec reveal" id="section-a" aria-labelledby="section-a-h">
+<div class="sec-head"><h2 id="section-a-h">Section with image</h2><dl class="specs"><div><dt>Spec label</dt><dd>Value</dd></div></dl></div>
+<div class="split">
+<div class="prose">
+<!-- EDIT: Section A text -->
+<p>Text on the left, one image on the right (stacks on phones).</p>
+<!-- END EDIT -->
+</div>
+<div class="media">
+<figure class="slot" data-slot="your-project/section-a" data-section="section-a" style="--ar:4/3"><a class="frame" href="../images/your-project/section-a.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/your-project/section-a.jpg" alt="Section A" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
+</div>
+</div>
+</section>
+<section class="sec reveal" id="section-b" aria-labelledby="section-b-h">
+<div class="sec-head"><h2 id="section-b-h">Section with two images</h2></div>
+<div class="prose">
+<!-- EDIT: Section B text -->
+<p>Text, then two images side by side.</p>
+<!-- END EDIT -->
+</div>
+<div class="figs-2 media">
+<figure class="slot" data-slot="your-project/section-b-01" data-section="section-b" style="--ar:4/3"><a class="frame" href="../images/your-project/section-b-01.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/your-project/section-b-01.jpg" alt="Section B, image 1" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
+<figure class="slot" data-slot="your-project/section-b-02" data-section="section-b" style="--ar:4/3"><a class="frame" href="../images/your-project/section-b-02.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/your-project/section-b-02.jpg" alt="Section B, image 2" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
+</div>
+<div class="sub" id="sub-heading">
+<div class="sub-head"><h3>Sub-section</h3><dl class="specs small"><div><dt>Spec</dt><dd>Value</dd></div></dl></div>
+<div class="split">
+<div class="prose">
+<!-- EDIT: Sub-section text -->
+<p>A smaller heading inside a section.</p>
+<!-- END EDIT -->
+</div>
+<div class="media">
+<figure class="slot" data-slot="your-project/sub-01" data-section="section-b" style="--ar:4/3"><a class="frame" href="../images/your-project/sub-01.jpg"><span class="sk" aria-hidden="true"></span><img src="../images/your-project/sub-01.jpg" alt="Sub-section" width="1600" height="1200" loading="lazy" decoding="async"></a></figure>
+</div>
+</div>
+</div>
+</section>
+<section class="sec reveal" id="section-c" aria-labelledby="section-c-h">
+<div class="sec-head"><h2 id="section-c-h">Section with video</h2></div>
+<div class="prose">
+<!-- EDIT: Section C text -->
+<p>Videos load when tapped. Replace VIDEO_ID with the YouTube ID (the part after v=).</p>
+<!-- END EDIT -->
+</div>
+<div class="video-wrap"><a class="video" href="https://www.youtube.com/watch?v=VIDEO_ID" data-yt="VIDEO_ID" target="_blank" rel="noopener"><span class="play" aria-hidden="true"></span><span class="video-label">Play video: Describe the video (YouTube)</span></a></div>
+</section>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="foot-title">Resume and contact</p>
+<ul>
+<li><a href="../resume.html">Resume</a></li>
+<li><a href="https://drive.google.com/file/d/1Zl9j40CmGx1udU-gcZPq7PdT4fEL3R8e/view?usp=sharing" target="_blank" rel="noopener">Resume (PDF)</a></li>
+<!-- TODO (Anand): add email and LinkedIn here, and in content/site.json under "contact".
+     Example:  <li><a href="mailto:you@example.com">Email</a></li>
+     The live Google Sites page lists no contact details, so none are shown. -->
+</ul>
+</div>
+</footer>
+</body>
+</html>

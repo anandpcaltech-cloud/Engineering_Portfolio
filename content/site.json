@@ -1,0 +1,660 @@
+{
+  "_about": "Data for the site. Body copy lives in the HTML files. Edit here for contact details, report links and cards.",
+  "resume_url": "https://drive.google.com/file/d/1Zl9j40CmGx1udU-gcZPq7PdT4fEL3R8e/view?usp=sharing",
+  "contact": {
+    "email": "",
+    "linkedin": "",
+    "TODO": "Anand: add email and LinkedIn here and in the footer of each page. The live Google Sites page lists none."
+  },
+  "cards": [
+    {
+      "id": "supermileage-2025-26",
+      "title": "SuperMileage 2025-26",
+      "dates": "2025-2026 Season",
+      "blurb": "In the 2025-2026 school year, I worked on a new branch of Foothill Racing, Foothill SuperMileage.",
+      "href": "projects/supermileage-2025-26.html",
+      "image": "supermileage-25/banner",
+      "specs": [
+        [
+          "Best mileage",
+          "143.41 mpg"
+        ],
+        [
+          "Min. safety factor",
+          "8"
+        ],
+        [
+          "Frame tolerance",
+          "~0.01 in"
+        ]
+      ]
+    },
+    {
+      "id": "cosmos-ucla",
+      "title": "COSMOS @ UCLA",
+      "dates": "Jul. 2025 – Aug. 2025",
+      "blurb": "We achieved an apogee of around 2,500 feet, a program record.",
+      "href": "projects/cosmos-ucla.html",
+      "image": "cosmos/finished-rocket",
+      "specs": [
+        [
+          "Apogee",
+          "~2,500 ft"
+        ],
+        [
+          "Motor",
+          "C6-5"
+        ]
+      ]
+    },
+    {
+      "id": "high-school-cim-cnc",
+      "title": "High School: CIM and CNC",
+      "dates": "Foothill High School, Class of 2026",
+      "blurb": "In my senior year, I worked with three close friends to maintain the engineering workshop and ensure it worked for the students who followed us.",
+      "href": "projects/high-school.html#cim",
+      "image": "high-school/hero",
+      "specs": [
+        [
+          "CNCs fixed and tuned",
+          "4"
+        ],
+        [
+          "3D printing setup",
+          "$10,000"
+        ]
+      ]
+    }
+  ],
+  "videos": {
+    "cosmos-robot": {
+      "id": "gZasap9v9yA",
+      "title": "PID biwheeled robot"
+    },
+    "cosmos-motor-test": {
+      "id": "fd6XrE4XTA8",
+      "title": "Rocket motor test"
+    },
+    "cosmos-cg-test": {
+      "id": "NpcKC4zXa60",
+      "title": "Center of gravity test"
+    },
+    "cosmos-launch": {
+      "id": "ID4FCLChDNs",
+      "title": "Rocket launch"
+    }
+  },
+  "reports": {
+    "fanuc": {
+      "title": "FANUC Robotic Arm Transfer System",
+      "report": "https://drive.google.com/file/d/1fsFNbd9K_KEBKmK-T0dBljdwG2i9v0vG/view?usp=sharing",
+      "videos": [
+        "https://youtube.com/shorts/OE0PhxEDpf0",
+        "https://youtube.com/shorts/r0junIoHhkc"
+      ]
+    },
+    "line-follower": {
+      "title": "Line Follower Vehicle",
+      "report": "https://drive.google.com/file/d/1cKS0sdT9ktwCjH7Es04oYDEXlhd5TEnF/view?usp=sharing",
+      "videos": [
+        "https://www.youtube.com/shorts/dKQxu4za6rA"
+      ]
+    },
+    "glider": {
+      "title": "Glider Design Project",
+      "report": "https://drive.google.com/file/d/1k2lOG9VZc_PMHC9FdNeIgm4NxhC58Gar/view?usp=sharing",
+      "videos": [
+        "https://www.youtube.com/watch?v=C3osTM75EOQ"
+      ]
+    },
+    "airfoil-787": {
+      "title": "787 Airfoil Design",
+      "report": "https://drive.google.com/file/d/1goZCo9pfx7BW84UQx2qqQER5uDnXyVLH/view?usp=sharing",
+      "videos": []
+    },
+    "solar-fuel-cell": {
+      "title": "Solar Fuel Cell Vehicle",
+      "report": "https://drive.google.com/file/d/10YxM5e9ABz2cPKAXWTh3oyKtogjUPffj/view?usp=sharing",
+      "videos": []
+    },
+    "agv": {
+      "title": "Automated Guided Vehicle",
+      "report": "https://drive.google.com/file/d/1RoNM7UL8NGUeMtWP3x9ytArkNtivMFYX/view?usp=sharing",
+      "videos": []
+    }
+  },
+  "images": [
+    {
+      "id": "home/hero",
+      "src": "images/home/hero.jpg",
+      "alt": "Anand's Engineering Portfolio",
+      "section": "hero",
+      "ratio": "4/3",
+      "page": "index"
+    },
+    {
+      "id": "supermileage-25/banner",
+      "src": "images/supermileage-25/banner.jpg",
+      "alt": "Foothill SuperMileage 2025-2026 season",
+      "section": "home-projects",
+      "ratio": "16/10",
+      "page": "index",
+      "viewer": false
+    },
+    {
+      "id": "cosmos/finished-rocket",
+      "src": "images/cosmos/finished-rocket.jpg",
+      "alt": "COSMOS rocket",
+      "section": "home-projects",
+      "ratio": "16/10",
+      "page": "index",
+      "viewer": false
+    },
+    {
+      "id": "high-school/hero",
+      "src": "images/high-school/hero.jpg",
+      "alt": "Honors Computer Integrated Manufacturing",
+      "section": "home-projects",
+      "ratio": "16/10",
+      "page": "index",
+      "viewer": false
+    },
+    {
+      "id": "home/aviation-01",
+      "src": "images/home/aviation-01.jpg",
+      "alt": "Aviation photo 1 at San Francisco International Airport (SFO)",
+      "section": "aviation",
+      "ratio": "3/2",
+      "page": "index"
+    },
+    {
+      "id": "home/aviation-02",
+      "src": "images/home/aviation-02.jpg",
+      "alt": "Aviation photo 2 at San Francisco International Airport (SFO)",
+      "section": "aviation",
+      "ratio": "3/2",
+      "page": "index"
+    },
+    {
+      "id": "home/aviation-03",
+      "src": "images/home/aviation-03.jpg",
+      "alt": "Aviation photo 3 at San Francisco International Airport (SFO)",
+      "section": "aviation",
+      "ratio": "3/2",
+      "page": "index"
+    },
+    {
+      "id": "home/aviation-04",
+      "src": "images/home/aviation-04.jpg",
+      "alt": "Aviation photo 4 at San Francisco International Airport (SFO)",
+      "section": "aviation",
+      "ratio": "3/2",
+      "page": "index"
+    },
+    {
+      "id": "home/aviation-05",
+      "src": "images/home/aviation-05.jpg",
+      "alt": "Aviation photo 5 at San Francisco International Airport (SFO)",
+      "section": "aviation",
+      "ratio": "3/2",
+      "page": "index"
+    },
+    {
+      "id": "home/aviation-06",
+      "src": "images/home/aviation-06.jpg",
+      "alt": "Aviation photo 6 at San Francisco International Airport (SFO)",
+      "section": "aviation",
+      "ratio": "3/2",
+      "page": "index"
+    },
+    {
+      "id": "home/aviation-07",
+      "src": "images/home/aviation-07.jpg",
+      "alt": "Aviation photo 7 at San Francisco International Airport (SFO)",
+      "section": "aviation",
+      "ratio": "3/2",
+      "page": "index"
+    },
+    {
+      "id": "home/aviation-08",
+      "src": "images/home/aviation-08.jpg",
+      "alt": "Aviation photo 8 at San Francisco International Airport (SFO)",
+      "section": "aviation",
+      "ratio": "3/2",
+      "page": "index"
+    },
+    {
+      "id": "home/aviation-09",
+      "src": "images/home/aviation-09.jpg",
+      "alt": "Aviation photo 9 at San Francisco International Airport (SFO)",
+      "section": "aviation",
+      "ratio": "3/2",
+      "page": "index"
+    },
+    {
+      "id": "supermileage-25/banner",
+      "src": "images/supermileage-25/banner.jpg",
+      "alt": "Foothill SuperMileage 2025-2026 season",
+      "section": "intro",
+      "ratio": "16/9",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/tube-fit",
+      "src": "images/supermileage-25/tube-fit.jpg",
+      "alt": "Tube test fit",
+      "section": "chassis",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/weld-jig",
+      "src": "images/supermileage-25/weld-jig.jpg",
+      "alt": "Steel space frame on welding jig",
+      "section": "chassis",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/frame-cad",
+      "src": "images/supermileage-25/frame-cad.jpg",
+      "alt": "Space frame CAD model",
+      "section": "chassis",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/frame-compare",
+      "src": "images/supermileage-25/frame-compare.jpg",
+      "alt": "Welded frame compared with the CAD model",
+      "section": "chassis",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/chassis-01",
+      "src": "images/supermileage-25/chassis-01.jpg",
+      "alt": "Steel space frame chassis",
+      "section": "chassis",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/chassis-02",
+      "src": "images/supermileage-25/chassis-02.jpg",
+      "alt": "Steel space frame chassis, second view",
+      "section": "chassis",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/knuckle-holder-failed",
+      "src": "images/supermileage-25/knuckle-holder-failed.jpg",
+      "alt": "Failed steering knuckle holder",
+      "section": "steering",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/knuckle-holder",
+      "src": "images/supermileage-25/knuckle-holder.jpg",
+      "alt": "Steering knuckle holder",
+      "section": "steering",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/steering-assembly",
+      "src": "images/supermileage-25/steering-assembly.jpg",
+      "alt": "Steering assembly",
+      "section": "steering",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/knuckle",
+      "src": "images/supermileage-25/knuckle.jpg",
+      "alt": "Steering knuckle",
+      "section": "steering",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/steering",
+      "src": "images/supermileage-25/steering.jpg",
+      "alt": "Steering system",
+      "section": "steering",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/brake-test",
+      "src": "images/supermileage-25/brake-test.jpg",
+      "alt": "Test mounting the brake caliper mount",
+      "section": "brakes",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/brake-mounted",
+      "src": "images/supermileage-25/brake-mounted.jpg",
+      "alt": "Brake mount on the vehicle",
+      "section": "brakes",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/brake-cad",
+      "src": "images/supermileage-25/brake-cad.jpg",
+      "alt": "Brake caliper mount in CAD",
+      "section": "brakes",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/electronics-01",
+      "src": "images/supermileage-25/electronics-01.jpg",
+      "alt": "Electronics, image 1",
+      "section": "electronics",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/electronics-02",
+      "src": "images/supermileage-25/electronics-02.jpg",
+      "alt": "Electronics, image 2",
+      "section": "electronics",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/progress-01",
+      "src": "images/supermileage-25/progress-01.jpg",
+      "alt": "Vehicle progress, April 2026, image 1",
+      "section": "progress",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/progress-02",
+      "src": "images/supermileage-25/progress-02.jpg",
+      "alt": "Vehicle progress, April 2026, image 2",
+      "section": "progress",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "supermileage-25/racing",
+      "src": "images/supermileage-25/racing.jpg",
+      "alt": "Foothill Racing 2025-2026",
+      "section": "racing",
+      "ratio": "4/3",
+      "page": "supermileage-2025-26"
+    },
+    {
+      "id": "cosmos/motor-thrust-graph",
+      "src": "images/cosmos/motor-thrust-graph.jpg",
+      "alt": "Experimental force against time for a C6-5 motor",
+      "section": "motor",
+      "ratio": "4/3",
+      "page": "cosmos-ucla"
+    },
+    {
+      "id": "cosmos/motor-rig",
+      "src": "images/cosmos/motor-rig.jpg",
+      "alt": "Rocket motor thrust rig",
+      "section": "motor",
+      "ratio": "4/3",
+      "page": "cosmos-ucla",
+      "optional": true
+    },
+    {
+      "id": "cosmos/carbon-body",
+      "src": "images/cosmos/carbon-body.jpg",
+      "alt": "Carbon fiber rocket body",
+      "section": "carbon-body",
+      "ratio": "3/4",
+      "page": "cosmos-ucla"
+    },
+    {
+      "id": "cosmos/fins",
+      "src": "images/cosmos/fins.jpg",
+      "alt": "Rocket fins",
+      "section": "carbon-body",
+      "ratio": "4/3",
+      "page": "cosmos-ucla"
+    },
+    {
+      "id": "cosmos/bulkhead",
+      "src": "images/cosmos/bulkhead.jpg",
+      "alt": "Motor retaining bulkhead",
+      "section": "carbon-body",
+      "ratio": "4/3",
+      "page": "cosmos-ucla"
+    },
+    {
+      "id": "cosmos/wind-tunnel",
+      "src": "images/cosmos/wind-tunnel.jpg",
+      "alt": "Wind tunnel testing",
+      "section": "wind-tunnel",
+      "ratio": "4/3",
+      "page": "cosmos-ucla"
+    },
+    {
+      "id": "cosmos/finished-rocket",
+      "src": "images/cosmos/finished-rocket.jpg",
+      "alt": "The finished rocket",
+      "section": "wind-tunnel",
+      "ratio": "16/9",
+      "page": "cosmos-ucla"
+    },
+    {
+      "id": "cosmos/team",
+      "src": "images/cosmos/team.jpg",
+      "alt": "The Brinleys team with the rocket before launch",
+      "section": "wind-tunnel",
+      "ratio": "16/9",
+      "page": "cosmos-ucla"
+    },
+    {
+      "id": "cosmos/launch",
+      "src": "images/cosmos/launch.jpg",
+      "alt": "Launch",
+      "section": "launch",
+      "ratio": "3/4",
+      "page": "cosmos-ucla"
+    },
+    {
+      "id": "supermileage-24/hero",
+      "src": "images/supermileage-24/hero.jpg",
+      "alt": "Foothill Racing 2024-2025 season",
+      "section": "intro",
+      "ratio": "16/9",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/chassis-01",
+      "src": "images/supermileage-24/chassis-01.jpg",
+      "alt": "Chassis",
+      "section": "chassis",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/chassis-02",
+      "src": "images/supermileage-24/chassis-02.jpg",
+      "alt": "Chassis, second view",
+      "section": "chassis",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/first-weld",
+      "src": "images/supermileage-24/first-weld.jpg",
+      "alt": "My first weld",
+      "section": "chassis",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/belt-grinder",
+      "src": "images/supermileage-24/belt-grinder.jpg",
+      "alt": "Finishing a cut on the belt grinder",
+      "section": "chassis",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/engine-01",
+      "src": "images/supermileage-24/engine-01.jpg",
+      "alt": "Engine from the lawnmower",
+      "section": "engines",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/engine-02",
+      "src": "images/supermileage-24/engine-02.jpg",
+      "alt": "Engine, second view",
+      "section": "engines",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/engine-cleaned",
+      "src": "images/supermileage-24/engine-cleaned.jpg",
+      "alt": "The cleaned engine with all the covers removed",
+      "section": "engines",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/diesel-01",
+      "src": "images/supermileage-24/diesel-01.jpg",
+      "alt": "Diesel engine",
+      "section": "diesel",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/diesel-02",
+      "src": "images/supermileage-24/diesel-02.jpg",
+      "alt": "Diesel engine with modifications",
+      "section": "diesel",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/transmission-01",
+      "src": "images/supermileage-24/transmission-01.jpg",
+      "alt": "Transmission",
+      "section": "transmission",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/transmission-02",
+      "src": "images/supermileage-24/transmission-02.jpg",
+      "alt": "Transmission, second view",
+      "section": "transmission",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "supermileage-24/summary",
+      "src": "images/supermileage-24/summary.jpg",
+      "alt": "Summary",
+      "section": "summary",
+      "ratio": "4/3",
+      "page": "supermileage-2024-25"
+    },
+    {
+      "id": "high-school/hero",
+      "src": "images/high-school/hero.jpg",
+      "alt": "Honors Computer Integrated Manufacturing",
+      "section": "cim",
+      "ratio": "16/9",
+      "page": "high-school"
+    },
+    {
+      "id": "high-school/tormach-01",
+      "src": "images/high-school/tormach-01.jpg",
+      "alt": "Tormach 1100M",
+      "section": "cim",
+      "ratio": "4/3",
+      "page": "high-school"
+    },
+    {
+      "id": "high-school/tormach-02",
+      "src": "images/high-school/tormach-02.jpg",
+      "alt": "Tormach 1100M, second view",
+      "section": "cim",
+      "ratio": "4/3",
+      "page": "high-school"
+    },
+    {
+      "id": "high-school/line-follower",
+      "src": "images/high-school/line-follower.jpg",
+      "alt": "Line follower vehicle",
+      "section": "cim",
+      "ratio": "4/3",
+      "page": "high-school"
+    },
+    {
+      "id": "high-school/aerospace",
+      "src": "images/high-school/aerospace.jpg",
+      "alt": "Honors Aerospace Engineering",
+      "section": "aerospace",
+      "ratio": "16/9",
+      "page": "high-school"
+    },
+    {
+      "id": "high-school/airfoil",
+      "src": "images/high-school/airfoil.jpg",
+      "alt": "787 airfoil design",
+      "section": "aerospace",
+      "ratio": "4/3",
+      "page": "high-school"
+    },
+    {
+      "id": "high-school/solar-car",
+      "src": "images/high-school/solar-car.jpg",
+      "alt": "Honors Principles of Engineering",
+      "section": "poe",
+      "ratio": "16/9",
+      "page": "high-school"
+    },
+    {
+      "id": "high-school/agv",
+      "src": "images/high-school/agv.jpg",
+      "alt": "Automated guided vehicle",
+      "section": "poe",
+      "ratio": "4/3",
+      "page": "high-school"
+    },
+    {
+      "id": "goals/banner",
+      "src": "images/goals/banner.jpg",
+      "alt": "Career and Education Goals",
+      "section": "banner",
+      "ratio": "16/9",
+      "page": "goals"
+    },
+    {
+      "id": "goals/research-01",
+      "src": "images/goals/research-01.jpg",
+      "alt": "Research Interests, image 1",
+      "section": "research",
+      "ratio": "4/3",
+      "page": "goals"
+    },
+    {
+      "id": "goals/research-02",
+      "src": "images/goals/research-02.jpg",
+      "alt": "Research Interests, image 2",
+      "section": "research",
+      "ratio": "4/3",
+      "page": "goals"
+    }
+  ]
+}
